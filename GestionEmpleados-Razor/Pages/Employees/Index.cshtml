@@ -1,0 +1,40 @@
+﻿@page
+@model GestionEmpleados_Razor.Pages.Employees.IndexModel
+
+<h2>Lista de Empleados</h2>
+<p>
+    <a asp-page="Create" class="btn btn-primary">Crear Nuevo Empleado</a>
+</p>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Nombre</th>
+            <th>Apellido</th>
+            <th>Edad</th>
+            <th>Puesto</th>
+            <th>Fecha Ingreso</th>
+            <th>Salario</th>
+            <th>Activo</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var empleado in Model.Empleados)
+        {
+            <tr>
+                <td>@empleado.Nombre</td>
+                <td>@empleado.Apellido</td>
+                <td>@empleado.Edad</td>
+                <td>@empleado.Puesto</td>
+                <td>@empleado.FechaIngreso.ToShortDateString()</td>
+                <td>@empleado.Salario.ToString("C")</td>
+                <td>@(empleado.Activo ? "Sí" : "No")</td>
+                <td>
+                    <a asp-page="Details" asp-route-id="@empleado.Id" class="btn btn-info btn-sm">Ver</a>
+                    <a asp-page="Edit" asp-route-id="@empleado.Id" class="btn btn-warning btn-sm">Editar</a>
+                    <a asp-page="Delete" asp-route-id="@empleado.Id" class="btn btn-danger btn-sm">Eliminar</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

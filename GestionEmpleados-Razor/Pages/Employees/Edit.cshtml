@@ -1,0 +1,37 @@
+﻿@page
+@model GestionEmpleados_Razor.Pages.Employees.EditModel
+<h2>Editar Empleado</h2>
+
+<form method="post">
+    <div asp-validation-summary="ModelOnly" class="text-danger"></div> 
+    
+    <input type="hidden" asp-for="Empleado.Id" />
+
+    <label asp-for="Empleado.Nombre"></label>
+    <input asp-for="Empleado.Nombre" class="form-control" />
+    <span asp-validation-for="Empleado.Nombre" class="text-danger"></span>
+
+    <label asp-for="Empleado.Apellido"></label>
+    <input asp-for="Empleado.Apellido" class="form-control" />
+    <span asp-validation-for="Empleado.Apellido" class="text-danger"></span>
+    
+    <label asp-for="Empleado.Edad"></label>
+    <input asp-for="Empleado.Edad" class="form-control" />
+    <span asp-validation-for="Empleado.Edad" class="text-danger"></span>
+
+
+    <label asp-for="Empleado.Puesto"></label>
+    <input asp-for="Empleado.Puesto" class="form-control" />
+    <span asp-validation-for="Empleado.Puesto" class="text-danger"></span>
+
+    <label asp-for="Empleado.FechaIngreso"></label>
+    <input asp-for="Empleado.FechaIngreso" class="form-control" />
+    <span asp-validation-for="Empleado.FechaIngreso" class="text-danger"></span>
+
+
+    <label asp-for="Empleado.Salario"></label>
+    <input asp-for="Empleado.Salario" class="form-control" type="number" />
+    <span asp-validation-for="Empleado.Salario" class="text-danger"></span>
+
+    <button type="submit">Guardar Cambios</button>
+</form>

@@ -1,0 +1,11 @@
+﻿@page
+@model GestionEmpleados_Razor.Pages.Employees.DeleteModel
+
+<h2>Eliminar Empleado</h2>
+<p>¿Estás seguro de que deseas eliminar este empleado @Model.Empleado.Nombre?</p>
+
+<form method="post">
+    <button type="submit" class="btn btn-danger">Eliminar</button>
+    <a asp-page="Index" class="btn btn-secondary">Cancelar</a>
+</form>
+

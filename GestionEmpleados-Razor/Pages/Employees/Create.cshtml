@@ -1,0 +1,47 @@
+﻿@page
+@model GestionEmpleados_Razor.Pages.Employees.CreateModel
+
+<h2>Crear Nuevo Empleado</h2>
+
+<form method="post">
+    <div class="form-group">
+
+        <label>Nombre</label>
+        <input asp-for="Empleado.Nombre" class="form-control" />
+        <span asp-validation-for="Empleado.Nombre" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+
+        <label>Apellido</label>
+        <input asp-for="Empleado.Apellido" class="form-control" />
+        <span asp-validation-for="Empleado.Apellido" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+
+        <label>Edad</label>
+        <input asp-for="Empleado.Edad" class="form-control" />
+        <span asp-validation-for="Empleado.Edad" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label>Cargo</label>
+        <input asp-for="Empleado.Puesto" class="form-control" />
+        <span asp-validation-for="Empleado.Puesto" class="text-danger"></span>
+    </div>
+
+
+    <div class="form-group">
+        <label>Fecha Ingreso</label>
+        <input asp-for="Empleado.FechaIngreso" class="form-control" />
+        <span asp-validation-for="Empleado.FechaIngreso" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label>Salario</label>
+        <input asp-for="Empleado.Salario" class="form-control" />
+        <span asp-validation-for="Empleado.Salario" class="text-danger"></span>
+    </div>    
+
+    <button type="submit" class="btn btn-success mt-3">Guardar</button>
+    <a asp-page="Index" class="btn btn-secondary mt-3">Volver</a>
+</form>

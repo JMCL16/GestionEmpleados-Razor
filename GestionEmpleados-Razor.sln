@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GestionEmpleados-Razor", "GestionEmpleados-Razor\GestionEmpleados-Razor.csproj", "{E5728840-B177-4E68-992A-0C2FB9DA140A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestGestionEmpleados", "TestGestionEmpleados\TestGestionEmpleados.csproj", "{F1C424D7-0E04-42C4-ABA0-FF00250F3388}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E5728840-B177-4E68-992A-0C2FB9DA140A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E5728840-B177-4E68-992A-0C2FB9DA140A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E5728840-B177-4E68-992A-0C2FB9DA140A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E5728840-B177-4E68-992A-0C2FB9DA140A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F1C424D7-0E04-42C4-ABA0-FF00250F3388}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F1C424D7-0E04-42C4-ABA0-FF00250F3388}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F1C424D7-0E04-42C4-ABA0-FF00250F3388}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F1C424D7-0E04-42C4-ABA0-FF00250F3388}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FE8EE63C-F56D-448F-A2B3-EB83E6B679A5}
+	EndGlobalSection
+EndGlobal

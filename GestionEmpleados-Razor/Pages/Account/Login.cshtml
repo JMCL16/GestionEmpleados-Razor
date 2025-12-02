@@ -1,0 +1,15 @@
+﻿@page
+@model GestionEmpleados_Razor.Pages.Account.LoginModel
+<h2>Login</h2>
+
+<form method="post">
+    <label>Usuario:</label>
+    <input type="text" asp-for="Username" />
+
+    <label>Contraseña:</label>
+    <input type="password" asp-for="Password" />
+
+    <button type="submit">Ingresar</button>
+</form>
+
+<p style="color:red">@Model.ErrorMessage</p>
